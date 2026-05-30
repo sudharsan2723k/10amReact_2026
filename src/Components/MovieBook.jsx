@@ -4,7 +4,7 @@ export default function MovieBook({name,rating,setnames}){
 
 
     const handleclick = () =>{
-         setnames("monkey d luffy")
+         setnames("king")
 
     }
         return(
